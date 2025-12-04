@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_staffprofile">
+  <section name="component">
+    <action name="core.admin" title="JLIB_RULES_ACTION_ADMIN" description="JLIB_RULES_ACTION_ADMIN_DESC" />
+    <action name="core.manage" title="JLIB_RULES_ACTION_MANAGE" description="JLIB_RULES_ACTION_MANAGE_DESC" />
+  </section>
+</access>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade" version="6.0">
+  <name>com_staffprofile</name>
+  <version>1.0.0</version>
+  <creationDate>2025-12-03</creationDate>
+  <author>Your Name</author>
+  <authorEmail>you@example.com</authorEmail>
+  <authorUrl>https://example.com</authorUrl>
+  <copyright>Copyright (C) 2025</copyright>
+  <license>GPL-2.0-or-later</license>
+  <description>Staff Profile Component</description>
+
+  <scriptfile>script.php</scriptfile>
+
+  <files>
+    <folder>administrator</folder>
+    <folder>site</folder>
+    <folder>media</folder>
+    <folder>language</folder>
+  </files>
+
+  <administration>
+    <menu>com_staffprofile</menu>
+    <metadata>
+      <layout title="COM_STAFFPROFILE_MENU" />
+    </metadata>
+  </administration>
+
+  <languages>
+    <language tag="en-GB">language/en-GB/en-GB.com_staffprofile.ini</language>
+    <language tag="en-GB">language/en-GB/en-GB.com_staffprofile.sys.ini</language>
+  </languages>
+
+  <media destination="com_staffprofile">
+    <folder>media/com_staffprofile</folder>
+  </media>
+</extension>
